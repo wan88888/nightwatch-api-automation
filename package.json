@@ -1,0 +1,27 @@
+{
+  "name": "nightwatch-api-automation",
+  "version": "1.0.0",
+  "description": "基于 Nightwatch.js 的 API 自动化测试框架",
+  "main": "index.js",
+  "scripts": {
+    "test": "nightwatch --env api_testing",
+    "test:api": "nightwatch test/ --env api_testing",
+    "test:parallel": "nightwatch --env api_testing --parallel",
+    "test:verbose": "nightwatch --env api_testing --verbose",
+    "report": "open tests_output/nightwatch-html-report/index.html"
+  },
+  "keywords": [
+    "nightwatch",
+    "api-testing",
+    "e2e-testing",
+    "automation",
+    "supertest"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@nightwatch/apitesting": "^3.1.4",
+    "nightwatch": "^3.15.0"
+  }
+}
